@@ -14,4 +14,4 @@ I'm a frontend trainee at **DEVMMND**.
 
 ### 📫 How to contact me:
 * Email: v.sido@devmmnd.com
-*
+
