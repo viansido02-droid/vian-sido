@@ -1,6 +1,6 @@
 # Hi there, I'm Vian Sido 👋
 
-I'm a frontend trainee at **DEVMIND**.
+I'm a frontend trainee at **DEVMMND**.
 
 ### 🛠️ What I know:
 * HTML
@@ -13,5 +13,5 @@ I'm a frontend trainee at **DEVMIND**.
 * Building responsive web interfaces
 
 ### 📫 How to contact me:
-* Email: viansido02@gmail.com
+* Email: v.sido@devmmnd.com
 *
